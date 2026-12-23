@@ -11,6 +11,14 @@ meta:
   - id: copyright.xhtml # 서지
   - id: endtitle.xhtml # 서지
   - id: a2 # 서지
+  - id: cover.xhtml # 표지
+    max_length: 569
+  - id: title.xhtml
+    max_length: 1075
+  - id: a0
+    max_length: 1076
+  - id: font.html
+    max_length: 543
 120: # 북큐브
   - id: epubfile-0001 # 표지
 211: # 신영 미디어
@@ -23,6 +31,8 @@ meta:
 565: # 가하
   - id: cover.xhtml # 표지
   - id: copyright.xhtml # 서지
+  - id: ill.xhtml
+    max_length: 535
 622: [] # 어울림출판사, 소설이당
 731: [] # TODO: 백연
 740: [] # TODO: 초우
@@ -320,6 +330,19 @@ meta:
 2391: # 케이오씨엠
   - id: cover.html # 표지
   - id: copyright.html # 서지 
+2404: # 북극여우
+  - id: (?i)cover(?!story) # 표지
+    regex: true
+    max_length: 1500
+  - id: (?i)copy # 서지
+    regex: true
+    max_length: 1500
+  - id: cr.xhtml # 서지
+    max_length: 1221
+  - id: title.html
+    max_length: 1043
+  - id: toc.xhtml # 목차
+    max_length: 666
 2433: # 박나영(샤샤슈슈)
   - id: cover.html # 표지
   - id: copyright.html # 서지 
@@ -424,6 +447,32 @@ meta:
   - id: cover.xhtml # 표지
   - id: copyright.xhtml # 서지
     force: true
+4402: # 러프미디어
+  - id: (?i)copy # 서지
+    regex: true
+    max_length: 1500
+  - id: cover.html # 표지
+    max_length: 629
+  - id: coverpage.xhtml # 표지
+    max_length: 442
+  - id: (?i)cover(?!story)
+    regex: true
+    max_length: 1500
+  - id: coverin.html
+    max_length: 569
+4610: # 라이크노벨
+  - id: (?i)cover(?!story) # 표지
+    regex: true
+    max_length: 1500
+  - id: (?i)copy
+    regex: true
+    max_length: 1589
+  - id: copyright.xhtml
+    max_length: 2783
+  - id: copyright_xhtml
+    max_length: 1492
+  - id: copyright-page
+    max_length: 1484
 undefined: # 미정의 (default)
   - id: (?i)cover(?!story)
     regex: true
